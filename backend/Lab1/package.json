@@ -4,10 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node index.js",
-    "eventloop": "node eventLoop.js",
-    "dom": "node dom.js"
+    "eventloop": "node index.js",
+    "dom": "node Assignment-1_domEvents.js"
   },
   "keywords": [],
   "author": "",
