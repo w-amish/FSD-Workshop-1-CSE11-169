@@ -2,12 +2,12 @@
   "name": "lab2",
   "version": "1.0.0",
   "description": "",
-  "main": "async.js",
+  "main": "Assignment2.js",
   "type": "module",
   "scripts": {
-    "start": "node async.js",
-    "json": "node async2.js",
-    "dom": "node dom2.js"
+    "start": "node Assignment2.js",
+    "json": "node Assignment2.js",
+    "files": "node FileHandling.js"
   },
   "keywords": [],
   "author": "",

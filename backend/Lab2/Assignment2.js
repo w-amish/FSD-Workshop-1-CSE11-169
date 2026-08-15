@@ -1,25 +1,6 @@
-import fs from "node:fs/promises";
-const filePath = "userdata.json";
+import fs from "node:fs/promises"
 
-// async function createFile(content) {
-//     try{
-//  await fs.writeFile("filepath", content, "utf-8");
-//     console.log("File created successfully");
-//  }
-// catch(err){
-//     console.log("Error in the file ");
-// }}
-//  async function readFile() {
-//     try{
-// await fs.promises.readFile("filepath", "utf-8");
-//     console.log(data);
-//  }
-//  catch(err){
-//     console.log("Error in the file ");
-// }}
-
-// "function calling"
-// createFile("hello world");
+const filePath = "userData.json"
 
 async function createFile(data) {
     try {
@@ -40,6 +21,7 @@ async function readFile() {
         const content = await fs.readFile(filePath, "utf8")
         const data = JSON.parse(content)
         console.log(data)
+        console.log("File read successfully")
     }
     catch (err) {
         console.log(err)
@@ -77,21 +59,22 @@ async function deleteFile() {
 async function run() {
     await createFile([
         {
-            name: "Akarsh",
-            age: 20
+            name: "AJ",
+            age: 19
         }
     ])
 
     await readFile()
 
     await appendFile({
-        name: "Akshat",
-        age: 21
+        name: "Anjaneesh",
+        age: 22
     })
 
     await readFile()
 
     await deleteFile()
 }
+export default {run}
 
 run()
