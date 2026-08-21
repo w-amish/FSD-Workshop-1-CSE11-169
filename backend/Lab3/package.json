@@ -2,11 +2,9 @@
   "name": "lab3",
   "version": "1.0.0",
   "description": "",
-  "main": "httpserver.js",
+  "main": "Assignment-3_httpServer.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node httpserver.js",
-    "files": "node httpserver_1.js"
+    "start": "node Assignment-3_httpServer.js"
   },
   "keywords": [],
   "author": "",
