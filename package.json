@@ -1,26 +1,34 @@
 {
-  "dependencies": {
-    "bootstrap": "^5.3.8",
-    "axios": "^1.20.0"
-  },
   "name": "fsd-workshop",
   "version": "1.0.0",
-  "description": "",
+  "description": "Full Stack Development workshop labs and projects.",
   "main": "index.js",
-  "devDependencies": {},
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "lab1": "npm --prefix backend/Lab1 start",
+    "lab1:dom": "npm --prefix backend/Lab1 run dom",
+    "lab2": "npm --prefix backend/Lab2 start",
+    "lab2:files": "npm --prefix backend/Lab2 run files",
+    "lab3": "npm --prefix backend/Lab3 start",
+    "lab4": "npm --prefix Frontend/reactapp run dev",
+    "lab5-6": "npm --prefix backend/Lab5-6 start",
+    "lab5-6:assignment": "npm --prefix backend/Lab5-6 run assignment",
+    "lab7": "npm --prefix backend/Lab7 start"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/<your-github-username>/FSD-Workshop-1-CSE11-169.git"
+    "url": "git+https://github.com/w-amish/FSD-Workshop-1-CSE11-169.git"
   },
-  "keywords": [],
+  "keywords": [
+    "fsd",
+    "workshop",
+    "labs"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/<your-github-username>/FSD-Workshop-1-CSE11-169/issues"
+    "url": "https://github.com/w-amish/FSD-Workshop-1-CSE11-169/issues"
   },
-  "homepage": "https://github.com/<your-github-username>/FSD-Workshop-1-CSE11-169#readme"
+  "homepage": "https://github.com/w-amish/FSD-Workshop-1-CSE11-169#readme",
+  "private": true
 }
