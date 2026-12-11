@@ -1,6 +1,5 @@
 node_modules/
 dist/
+*.local.json*
 .env
 *.log
-.DS_Store
-Backend/data/

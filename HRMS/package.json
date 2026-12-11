@@ -1,0 +1,13 @@
+{
+  "name": "hrms",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "build": "npm run build -w frontend",
+    "start": "npm run build && node backend/server.js",
+    "test": "node --test backend/test.js"
+  }
+}
